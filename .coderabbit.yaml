@@ -62,8 +62,8 @@ reviews:
     title:
       mode: warning
       requirements: 'A Conventional Commit header: type(scope)?!?: subject, with type one of feat, fix, perf, refactor,
-        docs, test, build, ci, chore, style, revert; subject in English, no trailing period, at most 72 characters.
-        Semantic-release reads it after a squash merge.'
+        docs, test, build, ci, chore, style, revert; subject without a trailing period, at most 72 characters. Semantic-release
+        reads it after a squash merge.'
     description:
       mode: warning
     docstrings:
