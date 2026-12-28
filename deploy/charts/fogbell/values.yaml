@@ -1,7 +1,7 @@
 image:
   repository: harbor.webgrip.dev/webgrip/fogbell
   # Defaults to the chart's appVersion. Pin a digest with `digest`.
-  tag: "@sha256:37824c6291eabd5153bba604c857b35b2864681be068a4fe15897444a1817a7a"
+  tag: "@sha256:a955dd34b3a5263c94cfba292fda10384746f1ad54f9362085c6aab1457e3181"
   digest: ""
   pullPolicy: IfNotPresent
 
