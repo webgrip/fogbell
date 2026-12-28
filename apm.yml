@@ -6,7 +6,7 @@ dependencies:
   apm:
     - git: https://forgejo.webgrip.dev/webgrip/agent-instructions.git
       path: collections/stack-platform
-      ref: v0.14.3
+      ref: v0.15.0
     - git: https://forgejo.webgrip.dev/webgrip/agent-instructions.git
       path: collections/core
-      ref: v0.14.3
+      ref: v0.15.0
