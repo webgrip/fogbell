@@ -1,11 +1,12 @@
 {
   $schema: 'https://docs.renovatebot.com/renovate-schema.json',
   extends: [
-    'local>webgrip/renovate-config:reviewed#v1.19.2',
-    'local>webgrip/renovate-config:golang#v1.19.2',
-    'local>webgrip/renovate-config:apm#v1.19.2',
-    'local>webgrip/renovate-config:docker-arg-pins#v1.19.2',
+    'local>webgrip/renovate-config:reviewed#v1.22.0',
+    'local>webgrip/renovate-config:golang#v1.22.0',
+    'local>webgrip/renovate-config:apm#v1.22.0',
+    'local>webgrip/renovate-config:docker-arg-pins#v1.22.0',
   ],
+  commitBody: 'Signed-off-by: {{{gitAuthor}}}',
   packageRules: [
     {
       description: 'For Go modules Renovate compares the go directive with each release\'s as exact versions, though both are minimums, and drops releases that declare another one. Minimal version selection already resolves the toolchain floor, and go mod tidy in the branch fails if a release needs a newer one.',
