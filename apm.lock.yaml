@@ -4,8 +4,8 @@ dependencies:
 - repo_url: webgrip/agent-instructions
   name: webgrip-core
   host: forgejo.webgrip.dev
-  resolved_commit: c434eca44f2cf6f0f1747c6e4028debd3e33bf79
-  resolved_ref: v0.16.0
+  resolved_commit: 99f3d8b3240aed56ed3e2f9bfd33c548a7dedcf8
+  resolved_ref: v0.17.0
   version: 0.0.0
   virtual_path: collections/core
   is_virtual: true
@@ -69,8 +69,8 @@ dependencies:
 - repo_url: webgrip/agent-instructions
   name: webgrip-stack-platform
   host: forgejo.webgrip.dev
-  resolved_commit: c434eca44f2cf6f0f1747c6e4028debd3e33bf79
-  resolved_ref: v0.16.0
+  resolved_commit: 99f3d8b3240aed56ed3e2f9bfd33c548a7dedcf8
+  resolved_ref: v0.17.0
   version: 0.0.0
   virtual_path: collections/stack-platform
   is_virtual: true
